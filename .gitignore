@@ -1,0 +1,19 @@
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Datasets: only the documentation and the synthetic example are tracked
+data/*
+!data/README.md
+!data/example/
+
+# Outputs: they contain individual-level data
+results/
+Rplots.pdf
+
+# Operating systems
+.DS_Store
+Thumbs.db
