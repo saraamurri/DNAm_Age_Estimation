@@ -48,8 +48,6 @@ Rscript mlr_age_estimation_models.R
 
 In RStudio, open `DNAm_Age_Estimation.Rproj` and source the script. To use the example data, set `data_dir` to `"data/example"` at the top of the script.
 
-The script was tested with R 4.3.3.
-
 ## Output
 
 Results are printed to the console and saved in `results/data/` or `results/example/`, depending on the input directory. CSV files use a semicolon delimiter and a comma decimal separator.
